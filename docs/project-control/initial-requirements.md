@@ -1,8 +1,8 @@
 # Initial Requirements
 
-**Project title:** A Web-Based Road Damage Detection and Geospatial Reporting System for San Pablo City, Laguna
+**Project title:** PaveSight: A Web-Based Road Damage Detection and Geospatial Reporting System for San Pablo City, Laguna
 
-These are preliminary planning requirements based on the currently agreed project scope. They require team and instructor review before being treated as final specifications.
+These are preliminary planning requirements based on the currently agreed project scope. They require review by the project owner and instructor before being treated as final specifications.
 
 ## Functional requirements
 
@@ -49,4 +49,4 @@ The current project does not provide automated structural-severity assessment, r
 
 ## Open decisions
 
-The team must still confirm the technology stack, hosting arrangement, user roles and access rules, report fields and status values, image limits and retention policy, detector configurations and training environment, and instructor-approved schedule.
+The project owner must still confirm the technology stack, hosting arrangement, user roles and access rules, report fields and status values, image limits and retention policy, detector configurations and training environment, and instructor-approved schedule.
