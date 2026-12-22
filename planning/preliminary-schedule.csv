@@ -1,11 +1,11 @@
 Phase,Planned period,Activities,Expected output,Owner,Dependencies,Status
-1. Project control,Week 1,Confirm scope create repository README task allocation backlog schedule risk register initial requirements and architecture sketch,W1-D project control pack,Ongkiatco, Camille Jean M.,W1-A and W1-B,In progress
-2. Requirements and design,Week 2,Review functional and non-functional requirements refine workflows and architecture,Approved requirements and design,Ongkiatco, Camille Jean M.,Phase 1,Not started
-3. Dataset preparation,Week 2-3,Finalize dataset documentation grouped data split and experiment protocol,Reproducible dataset split and protocol,Ongkiatco, Camille Jean M.,W1-B,Not started
-4. Model feasibility and comparison,Week 3-5,Select at least two feasible configurations run controlled experiments and record metrics,Model comparison results,Ongkiatco, Camille Jean M.,Phase 3,Not started
-5. Web prototype development,Week 3-6,Build resident report submission administrator review and report management,Working web prototype,Ongkiatco, Camille Jean M.,Phase 2,Not started
-6. Geospatial integration,Week 5-6,Integrate map-based location and report visualization,Working geospatial features,Ongkiatco, Camille Jean M.,Phase 5,Not started
-7. System integration and testing,Week 7,Integrate modules test functional flows error handling and access controls,Test records and resolved issues,Ongkiatco, Camille Jean M.,Phases 4-6,Not started
-8. Final evaluation and documentation,Week 8,Run held-out model evaluation complete analysis and prepare final documentation,Final evaluation and project report,Ongkiatco, Camille Jean M.,Phases 4 and 7,Not started
+1. Project control,Week 1,Confirm scope create repository README task allocation backlog schedule risk register initial requirements and architecture sketch,W1-D project control pack,Camille Jean M. Ongkiatco,W1-A and W1-B,In progress
+2. Requirements and design,Week 2,Review functional and non-functional requirements refine workflows and architecture,Approved requirements and design,Camille Jean M. Ongkiatco,Phase 1,Not started
+3. Dataset preparation,Week 2-3,Finalize dataset documentation grouped data split and experiment protocol,Reproducible dataset split and protocol,Camille Jean M. Ongkiatco,W1-B,Not started
+4. Model feasibility and comparison,Week 3-5,Select at least two feasible configurations run controlled experiments and record metrics,Model comparison results,Camille Jean M. Ongkiatco,Phase 3,Not started
+5. Web prototype development,Week 3-6,Build resident report submission administrator review and report management,Working web prototype,Camille Jean M. Ongkiatco,Phase 2,Not started
+6. Geospatial integration,Week 5-6,Integrate map-based location and report visualization,Working geospatial features,Camille Jean M. Ongkiatco,Phase 5,Not started
+7. System integration and testing,Week 7,Integrate modules test functional flows error handling and access controls,Test records and resolved issues,Camille Jean M. Ongkiatco,Phases 4-6,Not started
+8. Final evaluation and documentation,Week 8,Run held-out model evaluation complete analysis and prepare final documentation,Final evaluation and project report,Camille Jean M. Ongkiatco,Phases 4 and 7,Not started
 
 **Schedule note:** Week numbers are a preliminary sequence, not confirmed calendar deadlines. Replace them with instructor-approved dates once the course schedule is available.
