@@ -1,19 +1,19 @@
 ID,Epic,Task,Description,Priority,Status,Owner,Acceptance / completion evidence,Dependencies
-PB-01,Project control,Confirm project scope,Review title objectives scope exclusions and research boundaries,High,In progress,Ongkiatco, Camille Jean M.,Scope reviewed and documented,W1-A
-PB-02,Project control,Complete repository documentation,Maintain README and project control folder,High,In progress,Ongkiatco, Camille Jean M.,README and planning documents committed,W1-D
-PB-03,Requirements,Confirm functional requirements,Review report submission detection review and map requirements,High,Not started,Ongkiatco, Camille Jean M.,Requirements reviewed and documented,PB-01
-PB-04,Requirements,Confirm non-functional requirements,Review security privacy usability and performance testing approach,Medium,Not started,Ongkiatco, Camille Jean M.,Quality requirements reviewed and documented,PB-03
-PB-05,Dataset,Finalize dataset preparation record,Document selected RDD2022 subsets counts known issues and data split plan,High,In progress,Ongkiatco, Camille Jean M.,Reproducible dataset record,W1-B
-PB-06,Dataset,Define leakage-aware data partitions,Group known duplicate/near-duplicate candidates before splitting,High,Not started,Ongkiatco, Camille Jean M.,Saved split manifest and documented method,PB-05
-PB-07,Model research,Select feasible detector configurations,Choose at least two candidates after resource feasibility review,High,Not started,Ongkiatco, Camille Jean M.,Documented configuration choices,PB-05
-PB-08,Model research,Run controlled comparison,Train/evaluate candidates under matched partitions and settings,High,Not started,Ongkiatco, Camille Jean M.,Metrics and experiment logs,PB-06; PB-07
-PB-09,Web application,Design resident reporting workflow,Specify image detail and location submission interactions,High,Not started,Ongkiatco, Camille Jean M.,Reviewed workflow and interface,PB-03
-PB-10,Web application,Design administrator review workflow,Specify review verification and status update actions,High,Not started,Ongkiatco, Camille Jean M.,Reviewed workflow and interface,PB-03
-PB-11,Geospatial,Design map and dashboard view,Specify map markers filters and summaries within agreed scope,Medium,Not started,Ongkiatco, Camille Jean M.,Reviewed map requirements,PB-03
-PB-12,Architecture,Define application interfaces,Document data flow between interface API storage database detector and map,High,In progress,Ongkiatco, Camille Jean M.,Reviewed architecture and interfaces,PB-03
-PB-13,Implementation,Build reporting and review prototype,Implement approved web workflows,High,Not started,Ongkiatco, Camille Jean M.,Demonstrable prototype,PB-09; PB-10; PB-12
-PB-14,Implementation,Integrate detection service,Connect image processing and persist detection results,High,Not started,Ongkiatco, Camille Jean M.,Successful end-to-end sample flow,PB-08; PB-12; PB-13
-PB-15,Implementation,Build geospatial visualization,Display report locations and agreed summaries,Medium,Not started,Ongkiatco, Camille Jean M.,Working map/dashboard,PB-11; PB-13
-PB-16,Testing,Conduct functional testing,Test submission review map and error handling,High,Not started,Ongkiatco, Camille Jean M.,Test cases and results,PB-13; PB-14; PB-15
-PB-17,Testing,Conduct final model evaluation,Evaluate selected configuration on held-out test partition,High,Not started,Ongkiatco, Camille Jean M.,Final metrics report,PB-08
-PB-18,Documentation,Prepare final technical and research documentation,Document implementation experiment results limitations and conclusions,High,Not started,Ongkiatco, Camille Jean M.,Reviewed final documentation,PB-16; PB-17
+PB-01,Project control,Confirm project scope,Review title objectives scope exclusions and research boundaries,High,In progress,Camille Jean M. Ongkiatco,Scope reviewed and documented,W1-A
+PB-02,Project control,Complete repository documentation,Maintain README and project control folder,High,In progress,Camille Jean M. Ongkiatco,README and planning documents committed,W1-D
+PB-03,Requirements,Confirm functional requirements,Review report submission detection review and map requirements,High,Not started,Camille Jean M. Ongkiatco,Requirements reviewed and documented,PB-01
+PB-04,Requirements,Confirm non-functional requirements,Review security privacy usability and performance testing approach,Medium,Not started,Camille Jean M. Ongkiatco,Quality requirements reviewed and documented,PB-03
+PB-05,Dataset,Finalize dataset preparation record,Document selected RDD2022 subsets counts known issues and data split plan,High,In progress,Camille Jean M. Ongkiatco,Reproducible dataset record,W1-B
+PB-06,Dataset,Define leakage-aware data partitions,Group known duplicate/near-duplicate candidates before splitting,High,Not started,Camille Jean M. Ongkiatco,Saved split manifest and documented method,PB-05
+PB-07,Model research,Select feasible detector configurations,Choose at least two candidates after resource feasibility review,High,Not started,Camille Jean M. Ongkiatco,Documented configuration choices,PB-05
+PB-08,Model research,Run controlled comparison,Train/evaluate candidates under matched partitions and settings,High,Not started,Camille Jean M. Ongkiatco,Metrics and experiment logs,PB-06; PB-07
+PB-09,Web application,Design resident reporting workflow,Specify image detail and location submission interactions,High,Not started,Camille Jean M. Ongkiatco,Reviewed workflow and interface,PB-03
+PB-10,Web application,Design administrator review workflow,Specify review verification and status update actions,High,Not started,Camille Jean M. Ongkiatco,Reviewed workflow and interface,PB-03
+PB-11,Geospatial,Design map and dashboard view,Specify map markers filters and summaries within agreed scope,Medium,Not started,Camille Jean M. Ongkiatco,Reviewed map requirements,PB-03
+PB-12,Architecture,Define application interfaces,Document data flow between interface API storage database detector and map,High,In progress,Camille Jean M. Ongkiatco,Reviewed architecture and interfaces,PB-03
+PB-13,Implementation,Build reporting and review prototype,Implement approved web workflows,High,Not started,Camille Jean M. Ongkiatco,Demonstrable prototype,PB-09; PB-10; PB-12
+PB-14,Implementation,Integrate detection service,Connect image processing and persist detection results,High,Not started,Camille Jean M. Ongkiatco,Successful end-to-end sample flow,PB-08; PB-12; PB-13
+PB-15,Implementation,Build geospatial visualization,Display report locations and agreed summaries,Medium,Not started,Camille Jean M. Ongkiatco,Working map/dashboard,PB-11; PB-13
+PB-16,Testing,Conduct functional testing,Test submission review map and error handling,High,Not started,Camille Jean M. Ongkiatco,Test cases and results,PB-13; PB-14; PB-15
+PB-17,Testing,Conduct final model evaluation,Evaluate selected configuration on held-out test partition,High,Not started,Camille Jean M. Ongkiatco,Final metrics report,PB-08
+PB-18,Documentation,Prepare final technical and research documentation,Document implementation experiment results limitations and conclusions,High,Not started,Camille Jean M. Ongkiatco,Reviewed final documentation,PB-16; PB-17
