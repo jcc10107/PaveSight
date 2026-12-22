@@ -37,7 +37,7 @@ This repository currently stores project planning and control artifacts. System 
 
 - `README.md` — project overview and repository guide.
 - `docs/project-control/` — requirements, architecture, risk register, and schedule.
-- `planning/` — task allocation and project backlog.
+- `planning/` — individual task allocation and project backlog.
 
 ## Project details
 
@@ -46,9 +46,10 @@ This repository currently stores project planning and control artifacts. System 
 - **Study location:** San Pablo City, Laguna
 - **Dataset basis:** Road Damage Detection 2022 (RDD2022)
 - **Research focus:** comparative evaluation of feasible object-detection configurations and a geospatial road-reporting prototype
+- **Project arrangement:** Individual project; one project member is responsible for all workstreams.
 
-## Project team
+## Project member
 
-Add the approved group-member names and assigned responsibilities to `planning/task-allocation.csv`. Do not assign GitHub accounts or claim completed work without confirmation.
+This is an individually completed project. All planning, research, dataset preparation, model experimentation, web development, geospatial integration, testing, and documentation responsibilities are assigned to the sole project member. The task-allocation file records the responsibilities under one owner.
 
-See `docs/project-control/` and `planning/` for the initial requirements, architecture sketch, schedule, risk register, backlog, and task-allocation template.
+See `docs/project-control/` and `planning/` for the initial requirements, architecture sketch, schedule, risk register, backlog, and task-allocation record.
