@@ -36,7 +36,7 @@ This repository currently stores project planning and control artifacts. System 
 ## Repository guide
 
 - `README.md` — project overview and repository guide.
-- `docs/project-control/` — requirements, architecture, risk register, and schedule.
+- `docs/project-control/` — requirements, architecture, risk register, schedule, and reuse/technology assessment.
 - `planning/` — individual task allocation and project backlog.
 
 ## Project details
