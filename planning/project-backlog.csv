@@ -1,19 +1,19 @@
 ID,Epic,Task,Description,Priority,Status,Owner,Acceptance / completion evidence,Dependencies
-PB-01,Project control,Confirm project scope,Review title objectives scope exclusions and research boundaries,High,In progress,[Member],Team-approved scope,W1-A
-PB-02,Project control,Complete repository documentation,Maintain README and project control folder,High,In progress,[Member],README and planning documents committed,W1-D
-PB-03,Requirements,Confirm functional requirements,Review report submission detection review and map requirements,High,Not started,[Member],Approved requirements list,PB-01
-PB-04,Requirements,Confirm non-functional requirements,Agree on security privacy usability and performance testing approach,Medium,Not started,[Member],Approved NFR list,PB-03
-PB-05,Dataset,Finalize dataset preparation record,Document selected RDD2022 subsets counts known issues and data split plan,High,In progress,[Member],Reproducible dataset record,W1-B
-PB-06,Dataset,Define leakage-aware data partitions,Group known duplicate/near-duplicate candidates before splitting,High,Not started,[Member],Saved split manifest and documented method,PB-05
-PB-07,Model research,Select feasible detector configurations,Choose at least two candidates after resource feasibility review,High,Not started,[Member],Documented configuration choices,PB-05
-PB-08,Model research,Run controlled comparison,Train/evaluate candidates under matched partitions and settings,High,Not started,[Member],Metrics and experiment logs,PB-06; PB-07
-PB-09,Web application,Design resident reporting workflow,Specify image detail and location submission interactions,High,Not started,[Member],Reviewed workflow and interface,PB-03
-PB-10,Web application,Design administrator review workflow,Specify review verification and status update actions,High,Not started,[Member],Reviewed workflow and interface,PB-03
-PB-11,Geospatial,Design map and dashboard view,Specify map markers filters and summaries within agreed scope,Medium,Not started,[Member],Reviewed map requirements,PB-03
-PB-12,Architecture,Define application interfaces,Document data flow between interface API storage database detector and map,High,In progress,[Member],Reviewed architecture and interfaces,PB-03
-PB-13,Implementation,Build reporting and review prototype,Implement approved web workflows,High,Not started,[Member],Demonstrable prototype,PB-09; PB-10; PB-12
-PB-14,Implementation,Integrate detection service,Connect image processing and persist detection results,High,Not started,[Member],Successful end-to-end sample flow,PB-08; PB-12; PB-13
-PB-15,Implementation,Build geospatial visualization,Display report locations and agreed summaries,Medium,Not started,[Member],Working map/dashboard,PB-11; PB-13
-PB-16,Testing,Conduct functional testing,Test submission review map and error handling,High,Not started,[Member],Test cases and results,PB-13; PB-14; PB-15
-PB-17,Testing,Conduct final model evaluation,Evaluate selected configuration on held-out test partition,High,Not started,[Member],Final metrics report,PB-08
-PB-18,Documentation,Prepare final technical and research documentation,Document implementation experiment results limitations and conclusions,High,Not started,[Member],Reviewed final documentation,PB-16; PB-17
+PB-01,Project control,Confirm project scope,Review title objectives scope exclusions and research boundaries,High,In progress,Sole Project Member,Scope reviewed and documented,W1-A
+PB-02,Project control,Complete repository documentation,Maintain README and project control folder,High,In progress,Sole Project Member,README and planning documents committed,W1-D
+PB-03,Requirements,Confirm functional requirements,Review report submission detection review and map requirements,High,Not started,Sole Project Member,Requirements reviewed and documented,PB-01
+PB-04,Requirements,Confirm non-functional requirements,Review security privacy usability and performance testing approach,Medium,Not started,Sole Project Member,Quality requirements reviewed and documented,PB-03
+PB-05,Dataset,Finalize dataset preparation record,Document selected RDD2022 subsets counts known issues and data split plan,High,In progress,Sole Project Member,Reproducible dataset record,W1-B
+PB-06,Dataset,Define leakage-aware data partitions,Group known duplicate/near-duplicate candidates before splitting,High,Not started,Sole Project Member,Saved split manifest and documented method,PB-05
+PB-07,Model research,Select feasible detector configurations,Choose at least two candidates after resource feasibility review,High,Not started,Sole Project Member,Documented configuration choices,PB-05
+PB-08,Model research,Run controlled comparison,Train/evaluate candidates under matched partitions and settings,High,Not started,Sole Project Member,Metrics and experiment logs,PB-06; PB-07
+PB-09,Web application,Design resident reporting workflow,Specify image detail and location submission interactions,High,Not started,Sole Project Member,Reviewed workflow and interface,PB-03
+PB-10,Web application,Design administrator review workflow,Specify review verification and status update actions,High,Not started,Sole Project Member,Reviewed workflow and interface,PB-03
+PB-11,Geospatial,Design map and dashboard view,Specify map markers filters and summaries within agreed scope,Medium,Not started,Sole Project Member,Reviewed map requirements,PB-03
+PB-12,Architecture,Define application interfaces,Document data flow between interface API storage database detector and map,High,In progress,Sole Project Member,Reviewed architecture and interfaces,PB-03
+PB-13,Implementation,Build reporting and review prototype,Implement approved web workflows,High,Not started,Sole Project Member,Demonstrable prototype,PB-09; PB-10; PB-12
+PB-14,Implementation,Integrate detection service,Connect image processing and persist detection results,High,Not started,Sole Project Member,Successful end-to-end sample flow,PB-08; PB-12; PB-13
+PB-15,Implementation,Build geospatial visualization,Display report locations and agreed summaries,Medium,Not started,Sole Project Member,Working map/dashboard,PB-11; PB-13
+PB-16,Testing,Conduct functional testing,Test submission review map and error handling,High,Not started,Sole Project Member,Test cases and results,PB-13; PB-14; PB-15
+PB-17,Testing,Conduct final model evaluation,Evaluate selected configuration on held-out test partition,High,Not started,Sole Project Member,Final metrics report,PB-08
+PB-18,Documentation,Prepare final technical and research documentation,Document implementation experiment results limitations and conclusions,High,Not started,Sole Project Member,Reviewed final documentation,PB-16; PB-17
