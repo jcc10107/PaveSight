@@ -1,8 +1,8 @@
 # PaveSight
 
-**Project title:** A Web-Based Road Damage Detection and Geospatial Reporting System for San Pablo City, Laguna
+**Project title:** PaveSight: A Web-Based Road Damage Detection and Geospatial Reporting System for San Pablo City, Laguna
 
-PaveSight is the repository name for the RoadEye academic project. The proposed system is intended to support road-damage documentation and monitoring in San Pablo City, Laguna through image-based damage detection, geospatial reporting, and administrative review.
+PaveSight is an individual academic project focused on road-damage detection, geospatial reporting, and administrative monitoring. The proposed system is intended to support road-damage documentation and monitoring in San Pablo City, Laguna through image-based damage detection, geospatial reporting, and administrative review.
 
 ## Project overview
 
@@ -41,7 +41,7 @@ This repository currently stores project planning and control artifacts. System 
 
 ## Project details
 
-- **Project name:** RoadEye
+- **Project name:** PaveSight
 - **Repository name:** PaveSight
 - **Study location:** San Pablo City, Laguna
 - **Dataset basis:** Road Damage Detection 2022 (RDD2022)
