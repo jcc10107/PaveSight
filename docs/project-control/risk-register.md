@@ -1,8 +1,8 @@
 # Initial Risk Register
 
-**Project:** A Web-Based Road Damage Detection and Geospatial Reporting System for San Pablo City, Laguna
+**Project:** PaveSight: A Web-Based Road Damage Detection and Geospatial Reporting System for San Pablo City, Laguna
 
-Likelihood and impact are preliminary judgments and should be reviewed by the team.
+Likelihood and impact are preliminary judgments and should be reviewed by the project owner and instructor.
 
 | ID | Risk | Likelihood | Impact | Mitigation / response | Owner role | Status |
 |---|---|---|---|---|---|---|
@@ -17,7 +17,7 @@ Likelihood and impact are preliminary judgments and should be reviewed by the te
 | R-09 | Schedule slippage may occur due to experiments, availability, or integration problems. | High | Medium | Maintain a prioritized backlog, assign owners, review progress weekly, and protect time for integration and testing. | Sole Project Member | Open |
 | R-10 | A model/configuration may not meet practical accuracy or inference-time needs. | Medium | High | Compare at least two feasible configurations using consistent validation procedures and report limitations honestly. | Sole Project Member | Open |
 | R-11 | Hosting or map services may have usage limits or availability constraints. | Medium | Medium | Check applicable service terms and quotas; document dependencies and fallback behavior. | Sole Project Member | Open |
-| R-12 | Unclear team ownership may leave tasks incomplete. | Medium | Medium | Replace role placeholders in task allocation with named owners and agree on deliverables. | Sole Project Member | Open |
+| R-12 | A single-person workload may create bottlenecks or delay parallel work. | High | Medium | Prioritize critical tasks, keep the backlog realistic, work in milestones, and raise schedule risks early. | Sole Project Member | Open |
 
 ## Review cadence
 
