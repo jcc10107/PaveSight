@@ -1,9 +1,9 @@
 Task ID,Workstream,Primary responsibility,Assigned member,Supporting member(s),Deliverable,Status
-TA-01,Project coordination,Coordinate milestones decisions and progress updates,Sole Project Member,None,Updated project plan,To be assigned
-TA-02,Research and documentation,Maintain proposal methodology references and consistency,Sole Project Member,None,Research documentation,To be assigned
-TA-03,Dataset preparation,Document dataset structure labels partitions and validation issues,Sole Project Member,None,Dataset preparation record,To be assigned
-TA-04,Model development,Prepare and compare feasible object-detection configurations,Sole Project Member,None,Model comparison results,To be assigned
-TA-05,Web application,Develop resident reporting and administrator review workflows,Sole Project Member,None,Web application modules,To be assigned
-TA-06,Geospatial features,Implement map location selection and report visualization,Sole Project Member,None,Geospatial features,To be assigned
-TA-07,Integration and testing,Integrate modules and document functional and system tests,Sole Project Member,None,Integration and testing records,To be assigned
-TA-08,Repository and documentation,Maintain README source control and project control artifacts,Sole Project Member,None,Updated repository documentation,In progress
+TA-01,Project coordination,Coordinate milestones decisions and progress updates,Ongkiatco, Camille Jean M.,None,Updated project plan,Planned
+TA-02,Research and documentation,Maintain proposal methodology references and consistency,Ongkiatco, Camille Jean M.,None,Research documentation,Planned
+TA-03,Dataset preparation,Document dataset structure labels partitions and validation issues,Ongkiatco, Camille Jean M.,None,Dataset preparation record,Planned
+TA-04,Model development,Prepare and compare feasible object-detection configurations,Ongkiatco, Camille Jean M.,None,Model comparison results,Planned
+TA-05,Web application,Develop resident reporting and administrator review workflows,Ongkiatco, Camille Jean M.,None,Web application modules,Planned
+TA-06,Geospatial features,Implement map location selection and report visualization,Ongkiatco, Camille Jean M.,None,Geospatial features,Planned
+TA-07,Integration and testing,Integrate modules and document functional and system tests,Ongkiatco, Camille Jean M.,None,Integration and testing records,Planned
+TA-08,Repository and documentation,Maintain README source control and project control artifacts,Ongkiatco, Camille Jean M.,None,Updated repository documentation,In progress
