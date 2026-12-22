@@ -1,9 +1,9 @@
 Task ID,Workstream,Primary responsibility,Assigned member,Supporting member(s),Deliverable,Status
-TA-01,Project coordination,Coordinate milestones meetings decisions and progress updates,[Member 1],[Team],Updated project plan,To be assigned
-TA-02,Research and documentation,Maintain proposal methodology references and consistency,[Member 2],[Team],Research documentation,To be assigned
-TA-03,Dataset preparation,Document dataset structure labels partitions and validation issues,[Member 3],[Member 2],Dataset preparation record,To be assigned
-TA-04,Model development,Prepare and compare feasible object-detection configurations,[Member 4],[Member 3],Model comparison results,To be assigned
-TA-05,Web application,Develop resident reporting and administrator review workflows,[Member 5],[Member 6],Web application modules,To be assigned
-TA-06,Geospatial features,Implement map location selection and report visualization,[Member 6],[Member 5],Geospatial features,To be assigned
-TA-07,Integration and testing,Integrate modules and document functional and system tests,[Member 1],[Team],Integration and testing records,To be assigned
-TA-08,Repository and documentation,Maintain README source control and project control artifacts,[Member 2],[Team],Updated repository documentation,In progress
+TA-01,Project coordination,Coordinate milestones decisions and progress updates,Sole Project Member,None,Updated project plan,To be assigned
+TA-02,Research and documentation,Maintain proposal methodology references and consistency,Sole Project Member,None,Research documentation,To be assigned
+TA-03,Dataset preparation,Document dataset structure labels partitions and validation issues,Sole Project Member,None,Dataset preparation record,To be assigned
+TA-04,Model development,Prepare and compare feasible object-detection configurations,Sole Project Member,None,Model comparison results,To be assigned
+TA-05,Web application,Develop resident reporting and administrator review workflows,Sole Project Member,None,Web application modules,To be assigned
+TA-06,Geospatial features,Implement map location selection and report visualization,Sole Project Member,None,Geospatial features,To be assigned
+TA-07,Integration and testing,Integrate modules and document functional and system tests,Sole Project Member,None,Integration and testing records,To be assigned
+TA-08,Repository and documentation,Maintain README source control and project control artifacts,Sole Project Member,None,Updated repository documentation,In progress
