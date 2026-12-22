@@ -140,7 +140,7 @@ The preliminary direction is a compact YOLO-based detection experiment with an a
 
 Arya, D., Maeda, H., Ghosh, S. K., Toshniwal, D., & Sekimoto, Y. (2022). *RDD2022: A multi-national image dataset for automatic road damage detection*. arXiv. https://arxiv.org/abs/2209.08538
 
-Arya, D., Maeda, H., Ghosh, S. K., Toshniwal, D., Sharma, M., Pham, V. V., Zhong, J., Al-Hammadi, M., Shami, M. B., Nguyen, D., Cheng, H., Zhang, J., Klein-Paste, A., Mork, H., Lindseth, F., Seto, T., Mraz, A., Kashiyama, T., & Sekimoto, Y. (2022). *Crowdsensing-based Road Damage Detection Challenge (CRDDC-2022)*. arXiv. https://arxiv.org/abs/2211.11362
+Arya, D., Maeda, H., Ghosh, S. K., Toshniwal, D., Omata, H., Kashiyama, T., & Sekimoto, Y. (2022). *Crowdsensing-based Road Damage Detection Challenge (CRDDC-2022)*. arXiv. https://arxiv.org/abs/2211.11362
 
 Arya, D., et al. (2024). RDD2022: A multi-national image dataset for automatic road damage detection. *Geoscience Data Journal, 11*(4), 846–862. https://doi.org/10.1002/gdj3.260
 
