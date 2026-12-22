@@ -1,8 +1,8 @@
 # Initial Architecture Sketch
 
-**Project:** A Web-Based Road Damage Detection and Geospatial Reporting System for San Pablo City, Laguna  
+**Project:** PaveSight: A Web-Based Road Damage Detection and Geospatial Reporting System for San Pablo City, Laguna  
 **Repository:** PaveSight  
-**Project name:** RoadEye
+**Project name:** PaveSight
 
 This is a conceptual architecture for planning. It does not claim that the components have already been implemented.
 
@@ -49,4 +49,4 @@ flowchart TD
 - Machine detections are predictions and are not equivalent to engineering assessments.
 - Administrators remain responsible for report verification and status updates.
 - The prototype does not automatically rank repairs, schedule maintenance, estimate costs, or dispatch crews.
-- Technology choices and deployment details remain subject to team and instructor approval.
+- Technology choices and deployment details remain subject to project-owner decisions and instructor approval.
